@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Price Control</h2>
+<div class="mb-3">
+    <button class="btn btn-secondary" onclick="loadPrices()">Load Prices</button>
+</div>
+<table class="table table-striped" id="prices-table">
+    <thead>
+    <tr>
+        <th>ID</th><th>Name</th><th>Price</th><th>Offer</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+{% endblock %}

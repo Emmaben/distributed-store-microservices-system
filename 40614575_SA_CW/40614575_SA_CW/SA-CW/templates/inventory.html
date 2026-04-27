@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Inventory Control</h2>
+
+<div class="mb-3">
+    <button class="btn btn-secondary me-2" onclick="loadInventory()">Load Inventory</button>
+    <button class="btn btn-warning" onclick="loadLowStock()">Low Stock Warnings</button>
+</div>
+
+<h5>All Inventory</h5>
+<table class="table table-striped" id="inventory-table">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Product</th>
+        <th>Quantity</th>
+        <th>Low Stock?</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<h5 class="mt-4">Warnings</h5>
+<ul id="warnings-list" class="list-group"></ul>
+
+{% endblock %}

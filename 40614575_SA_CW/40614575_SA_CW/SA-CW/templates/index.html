@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 class="mb-3">DE-Store Dashboard</h1>
+<p class="lead">Manage prices, inventory, finance applications and view performance reports.</p>
+<div class="row">
+    <div class="col-md-3">
+        <a href="{{ url_for('prices_page') }}" class="btn btn-primary w-100 mb-2">Price Control</a>
+    </div>
+    <div class="col-md-3">
+        <a href="{{ url_for('inventory_page') }}" class="btn btn-primary w-100 mb-2">Inventory Control</a>
+    </div>
+    <div class="col-md-3">
+        <a href="{{ url_for('finance_page') }}" class="btn btn-primary w-100 mb-2">Finance Approval</a>
+    </div>
+    <div class="col-md-3">
+        <a href="{{ url_for('reports_page') }}" class="btn btn-primary w-100 mb-2">Reports & Analysis</a>
+    </div>
+</div>
+{% endblock %}

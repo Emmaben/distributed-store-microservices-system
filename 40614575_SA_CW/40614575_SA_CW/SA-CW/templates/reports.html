@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Reports & Performance Analysis</h2>
+
+<div class="mb-3">
+    <button class="btn btn-secondary" onclick="loadPerformance()">Load Performance Report</button>
+</div>
+
+<div id="report-card" class="card d-none">
+    <div class="card-body">
+        <h5 class="card-title">Store Performance</h5>
+        <p class="card-text">
+            <strong>Total Sales:</strong> <span id="rep-total-sales">0</span><br>
+            <strong>Total Revenue:</strong> £<span id="rep-total-revenue">0.00</span><br>
+            <strong>Top Product:</strong> <span id="rep-top-product">N/A</span><br>
+            <strong>Top Product Quantity:</strong> <span id="rep-top-qty">0</span>
+        </p>
+    </div>
+</div>
+{% endblock %}
